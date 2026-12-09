@@ -10,6 +10,7 @@ and a network connection for the Google Fonts.
 """
 
 import pathlib
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -639,6 +640,52 @@ def hero_page():
 </div></body></html>"""
 
 
+# LinkedIn banner, 1584 x 396. LinkedIn lays the profile photo over the bottom-left
+# corner, so the left ~30% stays decorative and the message sits to its right.
+LINKEDIN_CSS = HERO_CSS.replace("border-radius: 20px;", "border-radius: 0;") + """
+.hero { width: 1584px; height: 396px; box-shadow: none; }
+.grid { -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 28%, transparent 34%, #000 80%); }
+.msg { position: absolute; left: 470px; top: 64px; width: 700px; }
+.kicker { font-size: 14px; }
+.big { font: 700 46px/1.12 'Space Grotesk', sans-serif; letter-spacing: -.03em; color: #F8FAFC; margin-top: 18px; }
+.creds { position: absolute; left: 470px; bottom: 54px; display: flex; gap: 10px; }
+.cred {
+  font: 500 14px/1 'JetBrains Mono', monospace; color: #E2E8F0; white-space: nowrap;
+  padding: 9px 13px; border-radius: 999px; border: 1px solid rgba(255,255,255,.18);
+  background: rgba(255,255,255,.06);
+}
+.cred b { color: #F5B041; font-weight: 700; }
+.sticker { font-size: 17px; }
+"""
+
+
+def linkedin_banner_page():
+    stickers = [
+        ("agentic-paper-reviewer", "#F5B041", "#1A1206", 1224, 88, -3),
+        ("jarvis", "#34D399", "#05261A", 1214, 170, 4),
+        ("presentation-brain", "#A78BFA", "#170F33", 1330, 166, 2),
+        ("caruca_v2", "#60A5FA", "#08142A", 1244, 248, -4),
+        ("diagrams", "#38BDF8", "#06202E", 1404, 246, 3),
+    ]
+    st = "".join(
+        f'<div class="sticker" style="left:{x}px;top:{y}px;background:{bg};color:{fg};'
+        f'transform:rotate({r}deg)">{t}</div>'
+        for t, bg, fg, x, y, r in stickers
+    )
+    creds = [("ex-", "Cognizant Chief Digital Officer"), ("ex-", "IBM Partner"),
+             ("ex-", "Ernst &amp; Young"), ("", "github.com/tirandagan")]
+    cr = "".join(f'<span class="cred"><b>{b}</b>{t}</span>' for b, t in creds)
+    return f"""<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>{LINKEDIN_CSS}</style></head>
+<body><div class="hero"><div class="grid"></div><div class="topline"></div>
+<div class="msg">
+  <div class="kicker">AI ADVISOR FOR ENTERPRISE TEAMS · PHD CANDIDATE IN AI</div>
+  <div class="big">I build AI agents that do careful work, and the tools that let you check it.</div>
+</div>
+<div class="creds">{cr}</div>
+{st}
+</div></body></html>"""
+
+
 def render(html, width, height, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
@@ -652,8 +699,11 @@ def render(html, width, height, out):
              f"--screenshot={png}", page.as_uri()],
             check=True, capture_output=True,
         )
-        subprocess.run(["cwebp", "-quiet", "-q", "90", "-alpha_q", "100", str(png), "-o", str(out)],
-                       check=True)
+        if out.suffix == ".png":
+            shutil.copyfile(png, out)
+        else:
+            subprocess.run(["cwebp", "-quiet", "-q", "90", "-alpha_q", "100", str(png), "-o", str(out)],
+                           check=True)
     print(f"  {out.relative_to(ROOT)}  {out.stat().st_size // 1024} KB")
 
 
@@ -663,6 +713,8 @@ def main(filters):
 
     if wanted("hero"):
         render(hero_page(), 1000, 340, ASSETS / "hero.webp")
+    if wanted("linkedin-banner"):
+        render(linkedin_banner_page(), 1584, 396, ROOT / "linkedin" / "linkedin-banner.png")
     for c in CARDS:
         if wanted(c["slug"]):
             h = 300 if c["kind"] == "compact" else 240
