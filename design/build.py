@@ -278,6 +278,59 @@ ART_CARUCA = f"""
 </svg>
 """
 
+ART_NAIVE = f"""
+<svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="10" width="124" height="70" rx="9" fill="{PANEL}" stroke="{EDGE}"/>
+  <circle cx="16" cy="22" r="3" fill="#F87171"/><circle cx="26" cy="22" r="3" fill="#FBBF24"/><circle cx="36" cy="22" r="3" fill="#34D399"/>
+  <text x="14" y="46" font-size="11" fill="{TEXT}"><tspan fill="$A">&gt;</tspan> write sort's</text>
+  <text x="14" y="62" font-size="11" fill="{TEXT}">  spec files</text>
+  <rect x="72" y="66" width="6" height="11" fill="$A"/>
+  <path d="M128 30 C150 30 154 22 166 22" stroke="$A" stroke-width="1.8" fill="none" stroke-dasharray="3 3"/>
+  <path d="M128 60 C150 60 154 66 166 66" stroke="$A" stroke-width="1.8" fill="none" stroke-dasharray="3 3"/>
+  <rect x="166" y="6" width="50" height="34" rx="6" fill="{PAPER}"/>
+  <text x="191" y="27" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1E2A44">syntax</text>
+  <rect x="166" y="50" width="50" height="34" rx="6" fill="{PAPER}"/>
+  <text x="191" y="71" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1E2A44">PaSh</text>
+  <g font-size="10" fill="{TEXT}">
+    <text x="4" y="118">Caruca</text><text x="4" y="146">agent</text><text x="4" y="174">truth</text>
+  </g>
+  <rect x="56" y="108" width="160" height="14" rx="7" fill="#1A2440"/>
+  <rect x="56" y="108" width="134" height="14" rx="7" fill="$B"/>
+  <rect x="56" y="136" width="160" height="14" rx="7" fill="#1A2440"/>
+  <rect x="56" y="136" width="134" height="14" rx="7" fill="$A"/>
+  <rect x="56" y="164" width="160" height="14" rx="7" fill="#1A2440"/>
+  <rect x="56" y="164" width="160" height="14" rx="7" fill="{MUTED}" opacity=".7"/>
+</svg>
+"""
+
+ART_RESCORE = f"""
+<svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+  <text x="4" y="14" font-size="9.5" fill="{MUTED}">8-bit scan, every row</text>
+  <g fill="$B">
+    <rect x="4" y="36" width="6" height="44" rx="2" opacity=".35"/><rect x="13" y="40" width="6" height="40" rx="2" opacity=".35"/>
+    <rect x="22" y="36" width="6" height="44" rx="2" opacity=".35"/><rect x="31" y="56" width="6" height="24" rx="2" opacity=".35"/>
+    <rect x="40" y="20" width="6" height="60" rx="2"/><rect x="49" y="46" width="6" height="34" rx="2" opacity=".35"/>
+    <rect x="58" y="36" width="6" height="44" rx="2" opacity=".35"/><rect x="67" y="62" width="6" height="18" rx="2" opacity=".35"/>
+    <rect x="76" y="16" width="6" height="64" rx="2"/><rect x="85" y="38" width="6" height="42" rx="2" opacity=".35"/>
+    <rect x="94" y="50" width="6" height="30" rx="2" opacity=".35"/><rect x="103" y="18" width="6" height="62" rx="2"/>
+    <rect x="112" y="34" width="6" height="46" rx="2" opacity=".35"/><rect x="121" y="58" width="6" height="22" rx="2" opacity=".35"/>
+    <rect x="130" y="36" width="6" height="44" rx="2" opacity=".35"/><rect x="139" y="44" width="6" height="36" rx="2" opacity=".35"/>
+    <rect x="148" y="14" width="6" height="66" rx="2"/><rect x="157" y="52" width="6" height="28" rx="2" opacity=".35"/>
+    <rect x="166" y="36" width="6" height="44" rx="2" opacity=".35"/><rect x="175" y="60" width="6" height="20" rx="2" opacity=".35"/>
+    <rect x="184" y="36" width="6" height="44" rx="2" opacity=".35"/><rect x="193" y="36" width="6" height="44" rx="2" opacity=".35"/>
+    <rect x="202" y="48" width="6" height="32" rx="2" opacity=".35"/><rect x="211" y="20" width="6" height="60" rx="2"/>
+  </g>
+  <path d="M2 30 H218" stroke="$A" stroke-width="1.4" stroke-dasharray="4 3"/>
+  
+  <path d="M110 90 V110" stroke="{MUTED}" stroke-width="2" stroke-linecap="round"/>
+  <path d="M104 104 l6 7 l6 -7" stroke="{MUTED}" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="24" y="120" width="172" height="30" rx="9" fill="{PANEL}" stroke="$A" stroke-width="1.4"/>
+  <text x="110" y="139.5" text-anchor="middle" font-size="11" fill="{TEXT}">certified window <tspan fill="$A" font-weight="700">31 rows</tspan></text>
+  <rect x="24" y="160" width="172" height="30" rx="9" fill="$A"/>
+  <text x="110" y="179.5" text-anchor="middle" font-size="10" font-weight="700" fill="#08142A">fp32 rescore = exact top 10</text>
+</svg>
+"""
+
 ART_AUTOMATA = f"""
 <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
   <defs><marker id="am" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="{TEXT}"/></marker></defs>
@@ -503,6 +556,14 @@ CARDS = [
          kicker="PhD research · Stevens", title="Caruca v2",
          tag="How much of a spec-mining pipeline for shell commands can an LLM run?",
          chips=[("", "LLM vs hand-written code"), ("6", "dimensions")], art=ART_CARUCA),
+    dict(slug="caruca-naive-llm", kind="standard", a="#34D399", b="#60A5FA",
+         kicker="PhD research · control arm", title="Naive LLM vs Caruca",
+         tag="One prompt, one Claude Code session: how close does it get to Caruca?",
+         chips=[("79", "shell commands"), ("", "PaSh benchmark suite")], art=ART_NAIVE),
+    dict(slug="certified-rescore", kind="standard", a="#38BDF8", b="#FB923C",
+         kicker="HPC research · IEEE BigData '26", title="Certified Rescore Windows",
+         tag="Exact embedding search on one H100, from 8-bit codes with an error bound.",
+         chips=[("1.12 ms", "exact, 1M rows"), ("4×", "less GPU memory")], art=ART_RESCORE),
     dict(slug="automata", kind="standard", a="#FACC15", b="#38BDF8",
          kicker="Interactive course · live", title="Automata",
          tag="Sipser's theory of computation, as machines you draw and run.",

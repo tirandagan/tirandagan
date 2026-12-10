@@ -96,6 +96,22 @@ A knowledge brain is an Obsidian vault of source-cited notes that an agent reads
       My PhD project. Caruca (Lamprou et al., 2025) mines specifications for opaque shell commands with hand-written code and a single LLM step. Caruca v2 puts an LLM in place of each stage and measures the result against the original and against human ground truth, on correctness, cost, coverage and reproducibility.
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/tirandagan/caruca-naive-llm"><img src="./assets/covers/caruca-naive-llm.webp" width="440" alt="Naive LLM vs Caruca: a single Claude Code session writes the specification files that Caruca mines, compared three ways" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/tirandagan/caruca-naive-llm">caruca-naive-llm</a></strong>
+      <br />
+      The control experiment for Caruca v2. A fresh Claude Code session gets a problem statement, two format descriptions and four worked examples, then writes a command's syntax file and its annotation file for the PaSh shell parallelizer on its own. Its files are compared with Caruca's output and with ground truth on 79 commands, and run inside PaSh's benchmark suite on a 64-core cluster node.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tirandagan/cs.801c.hpc"><img src="./assets/covers/certified-rescore.webp" width="440" alt="Certified Rescore Windows: exact embedding search on one H100 GPU from error-bounded 8-bit codes" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/tirandagan/cs.801c.hpc">Certified Rescore Windows</a></strong> &nbsp;·&nbsp; <a href="https://github.com/tirandagan/cs.801c.hpc/blob/main/docs/paper/ieee/draft_2026-11-20.pdf">paper</a>
+      <br />
+      Exact nearest-neighbor search for retrieval-augmented generation (RAG) on one NVIDIA H100. A first pass scores every stored embedding from an error-bounded 8-bit code; a second rescores at full precision only the rows the bound cannot rule out, so the top ten is always exact. On one million real embeddings a query took a median of 1.12 ms with a quarter of the GPU memory. With William Eiers and Xiaodong Yu, for the IWBDR-6 workshop at IEEE BigData 2026.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://computation-theory-app.vercel.app"><img src="./assets/covers/automata.webp" width="440" alt="Automata: an interactive theory of computation course where learners draw and run machines" /></a>
       <br /><br />
       <strong><a href="https://github.com/tirandagan/computation-theory-app">Automata</a></strong> &nbsp;·&nbsp; <a href="https://computation-theory-app.vercel.app">live demo</a>
