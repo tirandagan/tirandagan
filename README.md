@@ -63,7 +63,7 @@ Plugins and skills for [Claude Code](https://claude.com/claude-code), Anthropic'
 
 ## Knowledge brains for AI agents
 
-A knowledge brain is an Obsidian vault of source-cited notes that an agent reads before it answers, so each piece of advice traces back to a dated source. All three are advisory and read-only.
+A knowledge brain is an Obsidian vault of source-cited notes that an agent reads before it answers, so each piece of advice traces back to a dated source. All of them are advisory and read-only.
 
 <table>
   <tr>
@@ -91,6 +91,11 @@ A knowledge brain is an Obsidian vault of source-cited notes that an agent reads
       A study partner for CS 601, the required PhD core course in theory of computation at Stevens. Each of the 19 lectures is told as a story from the original papers, with animated infographics, a browser lab and a self-check. Ask your agent to explain, quiz you or check a proof; for problem sets it gives hints, never answers. 157 verified sources, 13 labs, and links into the Automata app below.
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/tirandagan/discrete-math-foundations-brain"><img src="./assets/covers/discrete-math-foundations-brain.webp" width="440" alt="Discrete Math Foundations Brain: a study partner for a graduate discrete math course, with illustrated lectures, graded homework walkthroughs and exam-style practice" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/tirandagan/discrete-math-foundations-brain">discrete-math-foundations-brain</a></strong>
+      <br />
+      A study partner for CS 810-B, the Stevens graduate course in logic, proofs and foundational math. It covers all 26 lectures, from truth tables to the halting problem, each with illustrated explanations and a self-check. Every homework problem is walked through the way the instructor grades it. Ask your agent for practice in the style of the course's own exams: an 83-question bank, a practice final and a plan for the one page of notes. 86 infographics, 76 dated sources.
     </td>
   </tr>
 </table>
