@@ -589,7 +589,7 @@ CARDS = [
     dict(slug="algorithmic-complexity-brain", kind="standard", a="#FB7185", b="#FACC15",
          kicker="Knowledge brain for agents", title="Algorithmic Complexity Brain",
          tag="A PhD theory course as a story: pictures, labs, hints, never answers.",
-         chips=[("19", "lectures"), ("13", "labs")], art=ART_COMPLEXITY),
+         chips=[("22", "lectures"), ("16", "labs")], art=ART_COMPLEXITY),
     dict(slug="caruca-v2", kind="standard", a="#60A5FA", b="#F5B041",
          kicker="PhD research · Stevens", title="Caruca v2",
          tag="How much of a spec-mining pipeline for shell commands can an LLM run?",

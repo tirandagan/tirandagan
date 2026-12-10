@@ -88,7 +88,7 @@ A knowledge brain is an Obsidian vault of source-cited notes that an agent reads
       <br /><br />
       <strong><a href="https://github.com/tirandagan/algorithmic-complexity-brain">algorithmic-complexity-brain</a></strong>
       <br />
-      A study partner for CS 601, the required PhD core course in theory of computation at Stevens. Each of the 19 lectures is told as a story from the original papers, with animated infographics, a browser lab and a self-check. Ask your agent to explain, quiz you or check a proof; for problem sets it gives hints, never answers. 157 verified sources, 13 labs, and links into the Automata app below.
+      A study partner for CS 601, the required PhD core course in theory of computation at Stevens. Each of the 22 lectures is told as a story from the original papers, with animated infographics, a browser lab and a self-check. Ask your agent to explain, quiz you or check a proof; for problem sets it gives hints, never answers. 193 verified sources, 16 labs, and links into the Automata app below.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/tirandagan/discrete-math-foundations-brain"><img src="./assets/covers/discrete-math-foundations-brain.webp" width="440" alt="Discrete Math Foundations Brain: a study partner for a graduate discrete math course, with illustrated lectures, graded homework walkthroughs and exam-style practice" /></a>
