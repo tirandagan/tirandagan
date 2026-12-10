@@ -364,6 +364,40 @@ ART_AUTOMATA = f"""
 </svg>
 """
 
+ART_COMPLEXITY = f"""
+<svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="54" cy="62" rx="50" ry="46" fill="color-mix(in srgb, $A 8%, transparent)" stroke="$A" stroke-width="1.6"/>
+  <ellipse cx="50" cy="72" rx="34" ry="30" fill="color-mix(in srgb, $B 10%, transparent)" stroke="$B" stroke-width="1.4"/>
+  <ellipse cx="46" cy="82" rx="19" ry="15" fill="{PANEL}" stroke="{TEXT}" stroke-width="1.3"/>
+  <text x="54" y="28" text-anchor="middle" font-size="9" fill="$A">DEC</text>
+  <text x="50" y="52" text-anchor="middle" font-size="9" fill="$B">CFL</text>
+  <text x="46" y="85" text-anchor="middle" font-size="9" fill="{TEXT}">REG</text>
+  <g stroke="{EDGE}" stroke-width="1">
+    <rect x="118" y="10" width="96" height="96" rx="6" fill="{PANEL}"/>
+    <path d="M118 29.2 H214 M118 48.4 H214 M118 67.6 H214 M118 86.8 H214"/>
+    <path d="M137.2 10 V106 M156.4 10 V106 M175.6 10 V106 M194.8 10 V106"/>
+  </g>
+  <g font-size="8.5" text-anchor="middle" fill="{MUTED}">
+    <text x="127.6" y="22.6">#</text><text x="146.8" y="22.6">q0</text><text x="166" y="22.6">1</text><text x="185.2" y="22.6">0</text><text x="204.4" y="22.6">#</text>
+    <text x="127.6" y="41.8">#</text><text x="146.8" y="41.8">1</text><text x="166" y="41.8">q1</text><text x="185.2" y="41.8">0</text><text x="204.4" y="41.8">#</text>
+    <text x="127.6" y="61">#</text><text x="146.8" y="61">1</text><text x="166" y="61">0</text><text x="185.2" y="61">q2</text><text x="204.4" y="61">#</text>
+  </g>
+  <rect x="137.2" y="29.2" width="57.6" height="38.4" rx="3" fill="color-mix(in srgb, $A 18%, transparent)" stroke="$A" stroke-width="2"/>
+  <text x="166" y="122" text-anchor="middle" font-size="8.5" fill="{MUTED}">legal 2×3 window</text>
+  <rect x="6" y="132" width="98" height="30" rx="9" fill="color-mix(in srgb, $A 16%, transparent)" stroke="$A" stroke-width="1.2"/>
+  <text x="55" y="151" text-anchor="middle" font-size="12" fill="{TEXT}"><tspan font-weight="700" fill="$A">P</tspan> ?= <tspan font-weight="700" fill="$A">NP</tspan></text>
+  <rect x="116" y="138" width="98" height="24" rx="7" fill="none" stroke="$B" stroke-width="1.3"/>
+  <path d="M126 146 l5 4 l-5 4" stroke="$B" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="154" font-size="9.5" fill="$B">hint 1 of 3</text>
+  <rect x="6" y="172" width="208" height="18" rx="4" fill="{PANEL}" stroke="{EDGE}"/>
+  <path d="M32 172 V190 M58 172 V190 M84 172 V190 M110 172 V190 M136 172 V190 M162 172 V190 M188 172 V190" stroke="{EDGE}"/>
+  <g font-size="9" text-anchor="middle" fill="{MUTED}"><text x="19" y="185">a</text><text x="45" y="185">a</text><text x="71" y="185">b</text>
+    <text x="123" y="185">c</text><text x="149" y="185">c</text><text x="175" y="185">␣</text><text x="201" y="185">␣</text></g>
+  <rect x="84" y="172" width="26" height="18" fill="color-mix(in srgb, $B 22%, transparent)" stroke="$B" stroke-width="1.4"/>
+  <text x="97" y="185" text-anchor="middle" font-size="9" font-weight="700" fill="$B">b</text>
+</svg>
+"""
+
 ART_RAG = f"""
 <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
   <path d="M6 30 h52 l18 18 v92 a6 6 0 0 1-6 6 h-64 a6 6 0 0 1-6-6 v-104 a6 6 0 0 1 6-6z" fill="{PAPER}"/>
@@ -552,6 +586,10 @@ CARDS = [
          kicker="Knowledge brain for agents", title="Special Ed Teaching Brain",
          tag="Research, not folklore, for teaching autistic and ADHD students.",
          chips=[("459", "verified sources"), ("78", "teacher notes")], art=ART_SPECIAL_ED),
+    dict(slug="algorithmic-complexity-brain", kind="standard", a="#FB7185", b="#FACC15",
+         kicker="Knowledge brain for agents", title="Algorithmic Complexity Brain",
+         tag="A PhD theory course as a story: pictures, labs, hints, never answers.",
+         chips=[("19", "lectures"), ("13", "labs")], art=ART_COMPLEXITY),
     dict(slug="caruca-v2", kind="standard", a="#60A5FA", b="#F5B041",
          kicker="PhD research · Stevens", title="Caruca v2",
          tag="How much of a spec-mining pipeline for shell commands can an LLM run?",

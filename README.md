@@ -63,7 +63,7 @@ Plugins and skills for [Claude Code](https://claude.com/claude-code), Anthropic'
 
 ## Knowledge brains for AI agents
 
-A knowledge brain is an Obsidian vault of source-cited notes that an agent reads before it answers, so each piece of advice traces back to a dated source. Both are advisory and read-only.
+A knowledge brain is an Obsidian vault of source-cited notes that an agent reads before it answers, so each piece of advice traces back to a dated source. All three are advisory and read-only.
 
 <table>
   <tr>
@@ -80,6 +80,17 @@ A knowledge brain is an Obsidian vault of source-cited notes that an agent reads
       <strong><a href="https://github.com/tirandagan/special-ed-teaching-brain">special-ed-teaching-brain</a></strong>
       <br />
       A coach for general education teachers from kindergarten to grade 8. Ask how to reach the autistic students and students with attention deficit hyperactivity disorder (ADHD) in your class, and it answers from research: what to try on Monday, who the evidence was studied on, and where it runs out. 459 verified sources, 78 notes.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tirandagan/algorithmic-complexity-brain"><img src="./assets/covers/algorithmic-complexity-brain.webp" width="440" alt="Algorithmic Complexity Brain: a study partner for a PhD theory of computation course, with story-driven lectures, labs and hint-only problem-set coaching" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/tirandagan/algorithmic-complexity-brain">algorithmic-complexity-brain</a></strong>
+      <br />
+      A study partner for CS 601, the required PhD core course in theory of computation at Stevens. Each of the 19 lectures is told as a story from the original papers, with animated infographics, a browser lab and a self-check. Ask your agent to explain, quiz you or check a proof; for problem sets it gives hints, never answers. 157 verified sources, 13 labs, and links into the Automata app below.
+    </td>
+    <td width="50%" valign="top">
     </td>
   </tr>
 </table>
