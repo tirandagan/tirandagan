@@ -59,6 +59,16 @@ Plugins and skills for [Claude Code](https://claude.com/claude-code), Anthropic'
       Lets Claude Code running inside Windows Subsystem for Linux (WSL) use a browser: Claude in Chrome from VS Code, or the Chrome already installed on your Windows desktop. The fix took a day to find; it should take you two minutes.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tirandagan/herdr-mission-control"><img src="./assets/covers/herdr-mission-control.webp" width="440" alt="Mission Control: a Claude Code skill that shows every agent you run in Herdr on one live board" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/tirandagan/herdr-mission-control">herdr-mission-control</a></strong>
+      <br />
+      A live mission-control board for the agents you run in parallel in <a href="https://herdr.dev">Herdr</a>. Your tab holds the orchestrator and the board, and the workers go to their own tab. Each agent's status, task, progress, tokens and latest reply are on one screen, and a click takes you to that agent.
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## Knowledge brains for AI agents

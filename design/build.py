@@ -213,6 +213,44 @@ ART_WSL = f"""
 </svg>
 """
 
+ART_MISSION = f"""
+<svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="8" width="216" height="184" rx="12" fill="{PANEL}" stroke="{EDGE}"/>
+  <path d="M14 29 l7 -9 v9 z" fill="$A"/><path d="M23 20 l7 9 h-7 z" fill="$A" opacity=".55"/>
+  <text x="36" y="28.5" font-size="9" font-weight="700" fill="{TEXT}">MISSION CONTROL</text>
+  <circle cx="204" cy="24" r="3.5" fill="#34D399"/>
+  <line x1="2" y1="38" x2="218" y2="38" stroke="{EDGE}"/>
+  <rect x="12" y="47" width="42" height="18" rx="4" fill="#15803D"/>
+  <text x="33" y="60" text-anchor="middle" font-size="10" font-weight="700" fill="#F8FAFC">GO</text>
+  <text x="61" y="59.5" font-size="8" fill="#34D399">ALL NOMINAL</text>
+  <rect x="156" y="47" width="52" height="18" rx="4" fill="$B"/>
+  <text x="182" y="59.5" text-anchor="middle" font-size="9" font-weight="700" fill="#1A1204">12.4M</text>
+  <rect x="12" y="74" width="62" height="32" rx="6" fill="#14532D"/>
+  <text x="43" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">3</text>
+  <text x="43" y="101" text-anchor="middle" font-size="6.5" fill="#34D399">ACTIVE</text>
+  <rect x="79" y="74" width="62" height="32" rx="6" fill="#161D33"/>
+  <text x="110" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="{MUTED}">0</text>
+  <text x="110" y="101" text-anchor="middle" font-size="6.5" fill="{MUTED}">HOLD</text>
+  <rect x="146" y="74" width="62" height="32" rx="6" fill="#0C4A6E"/>
+  <text x="177" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">2</text>
+  <text x="177" y="101" text-anchor="middle" font-size="6.5" fill="#38BDF8">DONE</text>
+  <rect x="8" y="114" width="204" height="22" rx="6" fill="color-mix(in srgb, $A 14%, transparent)" stroke="$A" stroke-width="1.2"/>
+  <rect x="15" y="119" width="3" height="12" rx="1.5" fill="#34D399"/>
+  <text x="24" y="129" font-size="8.5" font-weight="700" fill="{TEXT}">PRICING</text>
+  <rect x="76" y="122" width="7" height="5" rx="1" fill="#34D399"/><rect x="85" y="122" width="7" height="5" rx="1" fill="#34D399"/><rect x="94" y="122" width="7" height="5" rx="1" fill="#34D399"/><rect x="103" y="122" width="7" height="5" rx="1" fill="#2A3350"/><rect x="112" y="122" width="7" height="5" rx="1" fill="#2A3350"/>
+  <rect x="128" y="122" width="56" height="5" rx="2.5" fill="{MUTED}" opacity=".5"/>
+  <rect x="15" y="143" width="3" height="12" rx="1.5" fill="#34D399"/>
+  <text x="24" y="153" font-size="8.5" font-weight="700" fill="{TEXT}">REVIEWER</text>
+  <rect x="76" y="146" width="7" height="5" rx="1" fill="#34D399"/><rect x="85" y="146" width="7" height="5" rx="1" fill="#34D399"/><rect x="94" y="146" width="7" height="5" rx="1" fill="#2A3350"/><rect x="103" y="146" width="7" height="5" rx="1" fill="#2A3350"/><rect x="112" y="146" width="7" height="5" rx="1" fill="#2A3350"/>
+  <rect x="128" y="146" width="72" height="5" rx="2.5" fill="{MUTED}" opacity=".5"/>
+  <rect x="15" y="166" width="3" height="12" rx="1.5" fill="#38BDF8"/>
+  <text x="24" y="176" font-size="8.5" font-weight="700" fill="{TEXT}">SUMMARY</text>
+  <path d="M77 172 l3 3 l6 -7" stroke="#38BDF8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="92" y="169" width="44" height="5" rx="2.5" fill="{MUTED}" opacity=".5"/>
+  <path d="M190 124 l0 17 l4.5 -4 l3.5 8 l3 -1.4 l-3.5 -7.8 l6 -.6 z" fill="#F8FAFC" stroke="#0A0E1C" stroke-width="1"/>
+</svg>
+"""
+
 ART_PRESENTATION = f"""
 <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
   <rect x="6" y="14" width="180" height="116" rx="12" fill="#17142E" stroke="$A" stroke-width="1.6"/>
@@ -578,6 +616,10 @@ CARDS = [
          kicker="Claude Code plugin", title="WSL Browser Bridge",
          tag="Claude Code inside WSL, driving the Chrome on your Windows desktop.",
          chips=[("", "VS Code · Cursor"), ("", "DevTools Protocol")], art=ART_WSL),
+    dict(slug="herdr-mission-control", kind="standard", a="#2DD4BF", b="#F5B041",
+         kicker="Claude Code skill · Herdr", title="Mission Control",
+         tag="A live board for the agents you run in parallel. One clean tab.",
+         chips=[("", "click to jump"), ("", "token total")], art=ART_MISSION),
     dict(slug="presentation-brain", kind="standard", a="#A78BFA", b="#F5B041",
          kicker="Knowledge brain for agents", title="Presentation Brain",
          tag="A talk coach: story first, then the slides, then the clock.",
