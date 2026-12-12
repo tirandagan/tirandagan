@@ -67,7 +67,13 @@ Plugins and skills for [Claude Code](https://claude.com/claude-code), Anthropic'
       <br />
       A live mission-control board for the agents you run in parallel in <a href="https://herdr.dev">Herdr</a>. Your tab holds the orchestrator and the board, and the workers go to their own tab. Each agent's status, task, progress, tokens and latest reply are on one screen, and a click takes you to that agent.
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tirandagan/day-one-spec"><img src="./assets/covers/day-one-spec.webp" width="440" alt="Day-one spec: a Claude Code skill that writes the specification for a new web application before any code exists" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/tirandagan/day-one-spec">day-one-spec</a></strong> &nbsp; <a href="https://github.com/tirandagan/day-one-spec/stargazers"><img src="https://img.shields.io/github/stars/tirandagan/day-one-spec?style=flat-square&color=60A5FA&label=stars" align="absmiddle" alt="day-one-spec GitHub stars" /></a>
+      <br />
+      Writes the specification for a new web application before any code exists, as a small linked wiki a coding agent reads on demand. Eight prompts ask the questions a founding spec owes, one family at a time, and write the pages from your answers only: every sentence traced to the turn it came from, every open point left open, and a script that checks the result and makes the agent's copy.
+    </td>
   </tr>
 </table>
 

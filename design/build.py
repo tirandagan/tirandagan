@@ -189,6 +189,32 @@ ART_JARVIS = f"""
 </svg>
 """
 
+ART_DAYONE = f"""
+<svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="8" width="216" height="184" rx="12" fill="{PANEL}" stroke="{EDGE}"/>
+  <text x="14" y="30" font-size="9.5" font-weight="700" fill="$A">spec/</text>
+  <text x="26" y="48" font-size="9" fill="{TEXT}">INDEX.md</text>
+  <text x="26" y="64" font-size="9" fill="{TEXT}">product.md</text>
+  <text x="26" y="80" font-size="9" fill="{TEXT}">capabilities/</text>
+  <text x="40" y="96" font-size="8.5" fill="{MUTED}">01_add_a_book.md</text>
+  <text x="40" y="111" font-size="8.5" fill="{MUTED}">02_mark_it_read.md</text>
+  <text x="26" y="127" font-size="9" fill="{TEXT}">data.md  rules.md  access.md</text>
+  <text x="26" y="143" font-size="9" fill="{TEXT}">left_to_builder.md</text>
+  <text x="26" y="159" font-size="9" fill="{TEXT}">roadmap.md  tasks/</text>
+  <text x="26" y="175" font-size="9" fill="{TEXT}">decisions_log.md</text>
+  <rect x="124" y="22" width="88" height="30" rx="7" fill="color-mix(in srgb, $A 14%, transparent)" stroke="$A" stroke-width="1.2"/>
+  <text x="131" y="35" font-size="7" font-weight="700" fill="$A">P6: what goes wrong?</text>
+  <text x="131" y="46" font-size="7.5" fill="{MUTED}">looks good · all set</text>
+  <path d="M128 40 L108 60" stroke="$A" stroke-width="1.2" fill="none" stroke-dasharray="3 2"/>
+  <rect x="128" y="62" width="82" height="22" rx="7" fill="color-mix(in srgb, $B 12%, transparent)" stroke="$B" stroke-width="1.2"/>
+  <text x="136" y="76" font-size="7.5" font-weight="700" fill="$B">[t:02-7]  traced</text>
+  <rect x="128" y="150" width="82" height="34" rx="7" fill="{PANEL}" stroke="{EDGE}"/>
+  <text x="136" y="164" font-size="7.5" fill="{TEXT}">check_spec.py</text>
+  <path d="M136 176 l4 4 l8-9" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="154" y="179" font-size="7.5" fill="{MUTED}">0 findings</text>
+</svg>
+"""
+
 ART_WSL = f"""
 <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
   <rect x="4" y="66" width="84" height="86" rx="10" fill="{PANEL}" stroke="{EDGE}"/>
@@ -612,6 +638,10 @@ CARDS = [
          kicker="Claude Code skill · SLURM", title="Jarvis",
          tag="Gets your GPU job running on Stevens' cluster within your wait budget.",
          chips=[("", "H100 · H200 · L40S"), ("", "shops alternatives")], art=ART_JARVIS),
+    dict(slug="day-one-spec", kind="standard", a="#60A5FA", b="#2DD4BF",
+         kicker="Claude Code skill", title="Day-one spec",
+         tag="The spec you could have written on day one, as a wiki a coding agent reads on demand.",
+         chips=[("8", "prompts, in order"), ("", "every sentence traced")], art=ART_DAYONE),
     dict(slug="wsl-browser-bridge", kind="standard", a="#F87171", b="#60A5FA",
          kicker="Claude Code plugin", title="WSL Browser Bridge",
          tag="Claude Code inside WSL, driving the Chrome on your Windows desktop.",
