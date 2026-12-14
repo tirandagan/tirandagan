@@ -623,6 +623,49 @@ ART_JS8VIEW = f"""
 </svg>
 """
 
+
+ART_VOICE = f"""
+<svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- speaker -->
+  <circle cx="44" cy="62" r="22" fill="{PANEL}" stroke="{EDGE}" stroke-width="1.5"/>
+  <path d="M8 150 C8 116 26 100 44 100 C62 100 80 116 80 150 Z" fill="{PANEL}" stroke="{EDGE}" stroke-width="1.5"/>
+  <ellipse cx="60" cy="68" rx="4.5" ry="3" fill="$A"/>
+  <!-- sound waves -->
+  <path d="M74 56 a14 14 0 0 1 0 24" stroke="$A" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M84 48 a26 26 0 0 1 0 40" stroke="$A" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".7"/>
+  <path d="M94 40 a38 38 0 0 1 0 56" stroke="$A" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".4"/>
+  <!-- fn key -->
+  <rect x="14" y="160" width="52" height="30" rx="7" fill="#1A2238" stroke="$A" stroke-width="1.6"/>
+  <rect x="14" y="160" width="52" height="26" rx="7" fill="{PANEL}" stroke="$A" stroke-width="1.6"/>
+  <text x="40" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="$A">fn</text>
+  <text x="72" y="178" font-size="8" fill="{MUTED}">hold</text>
+  <!-- terminal -->
+  <rect x="104" y="18" width="112" height="124" rx="10" fill="{PANEL}" stroke="{EDGE}"/>
+  <circle cx="116" cy="30" r="3" fill="#E5484D"/><circle cx="126" cy="30" r="3" fill="#F5B041"/><circle cx="136" cy="30" r="3" fill="#34D399"/>
+  <text x="146" y="33" font-size="8" fill="{MUTED}">claude</text>
+  <line x1="104" y1="40" x2="216" y2="40" stroke="{EDGE}"/>
+  <!-- waveform being heard -->
+  <g fill="$A">
+    <rect x="114" y="56" width="3" height="8" rx="1.5"/><rect x="120" y="50" width="3" height="20" rx="1.5"/>
+    <rect x="126" y="44" width="3" height="32" rx="1.5"/><rect x="132" y="52" width="3" height="16" rx="1.5"/>
+    <rect x="138" y="47" width="3" height="26" rx="1.5"/><rect x="144" y="54" width="3" height="12" rx="1.5"/>
+    <rect x="150" y="49" width="3" height="22" rx="1.5"/><rect x="156" y="57" width="3" height="6" rx="1.5"/>
+  </g>
+  <text x="168" y="64" font-size="8" fill="{MUTED}">0.1 s</text>
+  <path d="M160 82 l0 0" stroke="none"/>
+  <!-- cleaned text -->
+  <text x="114" y="94" font-size="9" fill="{TEXT}"><tspan fill="$B" font-weight="700">&gt;</tspan> Refactor the</text>
+  <text x="114" y="107" font-size="9" fill="{TEXT}">login handler:</text>
+  <text x="114" y="121" font-size="9" fill="{TEXT}"><tspan fill="$B">1.</tspan> add types</text>
+  <text x="114" y="134" font-size="9" fill="{TEXT}"><tspan fill="$B">2.</tspan> unit tests<tspan fill="$B">▌</tspan></text>
+  <!-- local badge -->
+  <rect x="110" y="156" width="104" height="30" rx="9" fill="color-mix(in srgb, $B 14%, transparent)" stroke="$B" stroke-width="1.2"/>
+  <path d="M121 177 v-8 a5 5 0 0 1 10 0 v8 z" fill="$B"/>
+  <rect x="119" y="175" width="14" height="8" rx="2" fill="$B"/>
+  <text x="140" y="175" font-size="8.5" font-weight="700" fill="$B">100% on-device</text>
+</svg>
+"""
+
 # ---------------------------------------------------------------- the cards
 
 CARDS = [
@@ -650,6 +693,10 @@ CARDS = [
          kicker="Claude Code skill · Herdr", title="Mission Control",
          tag="A live board for the agents you run in parallel. One clean tab.",
          chips=[("", "click to jump"), ("", "token total")], art=ART_MISSION),
+    dict(slug="voice-dictate", kind="standard", a="#FB923C", b="#2DD4BF",
+         kicker="Claude Code skill · macOS", title="Voice Dictate",
+         tag="Hold fn, speak, release. Talk to Claude Code with local models, no subscription.",
+         chips=[("0.5 s", "speech to text"), ("", "learns your words")], art=ART_VOICE),
     dict(slug="presentation-brain", kind="standard", a="#A78BFA", b="#F5B041",
          kicker="Knowledge brain for agents", title="Presentation Brain",
          tag="A talk coach: story first, then the slides, then the clock.",

@@ -75,6 +75,16 @@ Plugins and skills for [Claude Code](https://claude.com/claude-code), Anthropic'
       Writes the specification for a new web application before any code exists, as a small linked wiki a coding agent reads on demand. Eight prompts ask the questions a founding spec owes, one family at a time, and write the pages from your answers only: every sentence traced to the turn it came from, every open point left open, and a script that checks the result and makes the agent's copy.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tirandagan/voice-dictate"><img src="./assets/covers/voice-dictate.webp" width="440" alt="Voice Dictate: a Claude Code skill for push-to-talk dictation on a Mac, with local speech recognition and cleanup" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/tirandagan/voice-dictate">voice-dictate</a></strong> &nbsp; <a href="https://github.com/tirandagan/voice-dictate/stargazers"><img src="https://img.shields.io/github/stars/tirandagan/voice-dictate?style=flat-square&color=FB923C&label=stars" align="absmiddle" alt="voice-dictate GitHub stars" /></a>
+      <br />
+      Talk to Claude Code instead of typing. Hold fn, speak, release: the words are transcribed, cleaned up and pasted into the terminal in about half a second. Speech recognition and cleanup both run on the Mac's own GPU, so nothing leaves the machine and there is no subscription. It turns spoken lists into numbered lists, applies "no, I meant" corrections, and learns the names and emails it gets wrong once.
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## Knowledge brains for AI agents
