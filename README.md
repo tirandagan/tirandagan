@@ -77,11 +77,11 @@ Plugins and skills for [Claude Code](https://claude.com/claude-code), Anthropic'
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/tirandagan/voice-dictate"><img src="./assets/covers/voice-dictate.webp" width="440" alt="Voice Dictate: a Claude Code skill for push-to-talk dictation on a Mac, with local speech recognition and cleanup" /></a>
+      <a href="https://github.com/tirandagan/dixi-transcriber"><img src="./assets/covers/dixi-transcriber.webp" width="440" alt="Dixi: push-to-talk dictation into Claude Code, with local speech recognition and cleanup, on Mac, Windows and Linux" /></a>
       <br /><br />
-      <strong><a href="https://github.com/tirandagan/voice-dictate">voice-dictate</a></strong> &nbsp; <a href="https://github.com/tirandagan/voice-dictate/stargazers"><img src="https://img.shields.io/github/stars/tirandagan/voice-dictate?style=flat-square&color=FB923C&label=stars" align="absmiddle" alt="voice-dictate GitHub stars" /></a>
+      <strong><a href="https://github.com/tirandagan/dixi-transcriber">dixi-transcriber</a></strong> &nbsp; <a href="https://github.com/tirandagan/dixi-transcriber/stargazers"><img src="https://img.shields.io/github/stars/tirandagan/voice-dictate?style=flat-square&color=FB923C&label=stars" align="absmiddle" alt="dixi-transcriber GitHub stars" /></a>
       <br />
-      Talk to Claude Code instead of typing. Hold fn, speak, release: the words are transcribed, cleaned up and pasted into the terminal in about half a second. Speech recognition and cleanup both run on the Mac's own GPU, so nothing leaves the machine and there is no subscription. It turns spoken lists into numbered lists, applies "no, I meant" corrections, and learns the names and emails it gets wrong once.
+      Dixi: talk to Claude Code instead of typing. Hold fn, speak, release: the words are transcribed, cleaned up and pasted into the terminal in about half a second. A Rust desktop app for Mac, Windows and Linux; speech recognition and cleanup run on the machine's own GPU, so nothing leaves it and there is no subscription. It turns spoken lists into numbered lists, applies "no, I meant" corrections, and learns the names and emails it gets wrong once.
     </td>
     <td width="50%" valign="top"></td>
   </tr>
